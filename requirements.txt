@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+Pillow
+python-jose
+passlib
+python-multipart
+werkzeug
